@@ -134,4 +134,4 @@ This means the migration has been applied successfully! If you connect to the da
 
 ![Database](http://i.imgur.com/wGH3dRW.png?1 "Database") 
 
-Unfortunately, there doesn't appear to be an easy way to force the UpperCamelCase convention, however I will update if I find a way (leave a comment if you know as well!). The sample code for this can be found on [GitHub](https://github.com/LordCheese/EntityFramework-MySQL/tree/Migrations). 
+Unfortunately, when I was setting up my local instance of MariaDB, I forgot to set the case conventions for database artifacts, so everything appears here in lower case. However, you can configure it to allow the MS standard of UpperCamelCase.
